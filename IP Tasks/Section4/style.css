@@ -1,0 +1,68 @@
+body{
+    background:#dfefff;
+}
+
+.container{
+    width: 300px;
+    margin: 15px auto;
+    background:#c9e4ff;
+    padding:10px;
+    border: 15px solid #2f6fd6;
+    text-align:center;
+}
+
+h1{
+    font-size:18px;
+    margin-bottom:5px;
+    color:#1f4fa3;
+}
+
+label{
+    font-weight:bold;
+    font-size:10px;
+    display:block;
+    text-align: left;
+    margin-left: 40px;
+    margin-bottom:3px;
+    color:#1f4fa3;
+}
+
+input{
+    width:70%;
+    height:15px;
+    font-size:12px;
+    margin-bottom:8px;
+    border:1px solid #2f6fd6;
+}
+
+button{
+    width:50%;
+    height:20px;
+    font-size:10px;
+    margin-top:10px;
+    background:#2f6fd6;
+    border:none;
+    color:white;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1f4fa3;
+}
+
+.checkbox input{
+    width: 12px;
+    height: 12px;
+}
+
+a {
+    color: #2f6fd6;
+}
+
+a.link{
+    font-size:11px;
+    display:block;
+    margin-top:6px;
+    text-decoration:none;
+    color:#1f4fa3;
+}

@@ -1,0 +1,103 @@
+/* p{
+    background-color: aqua;
+    width: 300px;
+    white-space: pre-wrap;
+    white-space: pre-line;
+    word-wrap: break-word;
+    overflow: visible;
+}   
+
+p{   
+    background-color: yellow;   
+    display: inline;   
+    width: 200px;   
+    height: 300px;   
+    margin: 30px;   
+    overflow: auto;    scroll hidden  visible 
+}   
+
+span{
+    background-color: antiquewhite;
+    display: block;
+    width: 200px;
+    height: 200px; 
+    margin: 30px;
+}  
+
+
+
+img{
+    width: 300px;
+    height: 300px;
+    float: right;
+}
+div{
+    clear: both;
+}  
+
+.parent{
+    background-color: aquamarine;
+    width: 300px;
+    height: 300px;
+}
+.line1{
+    background-color: blue;
+    height: 30px;
+    position: absolute;
+    z-index: 2;
+}
+.line2{
+    background-color:red;
+    height: 30px;
+    position: absolute;
+    left: 10px;
+    top: 10px;
+    z-index: 3;
+}
+.line3{
+    background-color:goldenrod;
+    height: 30px;
+    position: absolute;
+    left: 20px;
+    top: 20px;
+}   
+
+ul{
+    list-style-type:square ;
+    list-style-position: inside ;
+    list-style: none;
+}   
+
+li{
+    background-color: aquamarine;
+}   
+
+.p1{   
+    visibility: hidden;   
+    display: none;   
+    opacity: 0.5;   
+}    */
+
+table{
+    width: 300px;
+    border: 1px solid rgb(204, 0, 255);
+    padding: 8px;
+}
+
+th{
+    color: rgb(223, 92, 215);
+    text-align: center;
+    font-style: italic;
+    border-bottom: 2px solid rgb(225, 94, 158) ;
+
+}
+td{
+    text-align: center;
+    padding-top: 10px;
+}
+.odd{
+    background-color:rgb(162, 110, 156);
+}
+.even{
+    background-color: rgb(240, 160, 223);
+}
